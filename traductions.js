@@ -7,6 +7,8 @@
    ========================================================= */
 
 const TRADUCTIONS_EN = {
+  "MVP · En ligne":
+    "MVP · Live",
   "<span>📍</span> Lyon · Ouvert à la mobilité":
     "<span>📍</span> Lyon, France · open to relocation",
   "À propos":
@@ -59,12 +61,12 @@ const TRADUCTIONS_EN = {
     "School projects",
   "En développement":
     "In development",
-  "Tu te souviens d'une scène, mais plus du titre ? Polaris utilise l'IA pour retrouver un <strong>film, une série, un jeu vidéo ou un livre</strong> à partir d'une simple description. L'app indique aussi <strong>où le regarder</strong> (plateformes de streaming), propose des suggestions, un quiz et les sorties cinéma — avec notes, likes et commentaires.":
-    "You remember a scene but not the title? Polaris uses AI to find a <strong>movie, TV show, video game or book</strong> from a simple description. The app also shows <strong>where to watch it</strong> (streaming platforms) and offers suggestions, a quiz and new cinema releases — with ratings, likes and comments.",
+  "Tu te souviens d'une scène, mais plus du titre ? Polaris utilise l'IA pour retrouver un <strong>film, une série, un jeu vidéo ou un livre</strong> à partir d'une simple description. Le MVP propose aussi les tendances, un catalogue filtrable, des fiches avec <strong>où le regarder</strong> (plateformes de streaming) et des favoris, en français et en anglais.":
+    "You remember a scene but not the title? Polaris uses AI to find a <strong>movie, TV show, video game or book</strong> from a simple description. The MVP also offers trending titles, a filterable catalogue, detail pages showing <strong>where to watch</strong> (streaming platforms) and favourites, in French and English.",
   "API Anthropic (IA)":
     "Anthropic API (AI)",
-  "Projet personnel · solo · site web d'abord, puis application mobile (APK)":
-    "Personal project · solo · website first, then mobile app (APK)",
+  "Projet personnel · solo · MVP en ligne, application mobile prévue":
+    "Personal project · solo · MVP live, mobile app planned",
   "Voir le site en ligne →":
     "Visit the live site →",
   "Terminé · En ligne":
