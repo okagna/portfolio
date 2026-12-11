@@ -7,6 +7,8 @@
    ========================================================= */
 
 const TRADUCTIONS_EN = {
+  "<span>📍</span> Lyon · Ouvert à la mobilité":
+    "<span>📍</span> Lyon, France · open to relocation",
   "À propos":
     "About",
   "Projets":
@@ -17,8 +19,8 @@ const TRADUCTIONS_EN = {
     "Background",
   "Me contacter":
     "Contact me",
-  "<span class=\"point-vert\"></span> Ouvert aux missions freelance":
-    "<span class=\"point-vert\"></span> Available for freelance work",
+  "<span class=\"point-vert\"></span> Recherche une alternance ou un stage · Ouvert au freelance":
+    "<span class=\"point-vert\"></span> Looking for a work-study position or internship · Open to freelance",
   "Étudiant en <strong>Bachelor 2 Informatique à l'ESGI</strong>. Je construis des sites et des applications mobiles — des outils utiles au quotidien comme des expériences pour se divertir.":
     "Second-year <strong>Computer Science Bachelor student at ESGI</strong>. I build websites and mobile apps — from everyday tools to fun experiences.",
   "Voir mes projets":
@@ -203,8 +205,8 @@ const TRADUCTIONS_EN = {
     "Personal projects",
   "Polaris et NOCTURNE : j'apprends chaque techno en construisant un vrai produit.":
     "Polaris and NOCTURNE: I learn each technology by building a real product.",
-  "Un site, une appli, une idée à concrétiser ? Je suis ouvert aux missions freelance et aux opportunités. Écris-moi !":
-    "A website, an app, an idea to bring to life? I'm open to freelance work and opportunities. Get in touch!",
+  "Je recherche une <strong>alternance</strong> (2 à 3 ans, rythme 3 jours en entreprise / 2 jours à l'école) ou un <strong>stage</strong>, en développement web &amp; mobile, systèmes &amp; réseaux ou cybersécurité. Basé à <strong>Lyon</strong>, ouvert à la mobilité. Un site, une appli, une idée à concrétiser ? Je suis aussi ouvert aux missions freelance. Écris-moi !":
+    "I'm looking for a <strong>work-study position</strong> (2 to 3 years, 3 days at the company / 2 days at school) or an <strong>internship</strong> in web &amp; mobile development, systems &amp; networks or cybersecurity. Based in <strong>Lyon</strong>, open to relocation. A website, an app, an idea to bring to life? I'm also open to freelance work. Get in touch!",
   "Nom":
     "Name",
   "Envoyer le message":
