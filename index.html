@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Développeur Web & Mobile</title>
+  <meta name="description" content="Portfolio d'un étudiant en Bachelor 2 Informatique à l'ESGI : développement web, mobile, systèmes et cybersécurité.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fond étoilé animé (dessiné en JS) -->
+  <canvas id="ciel" aria-hidden="true"></canvas>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="nav">
+    <a href="#accueil" class="nav__logo">
+      <span class="etoile">✦</span> <span data-nom-court>TON NOM</span>
+    </a>
+    <button class="nav__burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav__liens" id="menu">
+      <a href="#apropos">À propos</a>
+      <a href="#projets">Projets</a>
+      <a href="#competences">Compétences</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#contact" class="btn btn--petit">Me contacter</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== ACCUEIL ========== -->
+    <section class="hero" id="accueil">
+      <p class="hero__badge"><span class="point-vert"></span> Ouvert aux missions freelance</p>
+      <h1 class="hero__titre">
+        Salut, moi c'est <span class="accent" data-nom>Ton Nom</span>.<br>
+        Je crée des applis <span class="typing" id="typing"></span><span class="curseur">|</span>
+      </h1>
+      <p class="hero__texte">
+        Étudiant en <strong>Bachelor 2 Informatique à l'ESGI</strong>.
+        Je construis des sites et des applications mobiles — des outils utiles au quotidien
+        comme des expériences pour se divertir.
+      </p>
+      <div class="hero__actions">
+        <a href="#projets" class="btn">Voir mes projets</a>
+        <a href="#contact" class="btn btn--contour">Discutons d'un projet</a>
+      </div>
+      <ul class="hero__stats">
+        <li><strong data-compteur="7">0</strong><span>projets réalisés ou en cours</span></li>
+        <li><strong data-compteur="4">0</strong><span>domaines : web, mobile, systèmes, cyber</span></li>
+        <li><strong>B2</strong><span>ESGI · 2026-2027</span></li>
+      </ul>
+    </section>
+
+    <!-- ========== À PROPOS ========== -->
+    <section class="section" id="apropos">
+      <h2 class="section__titre"><span class="num">01.</span> À propos</h2>
+      <div class="apropos">
+        <div class="apropos__texte revele">
+          <p>
+            Je suis en deuxième année de Bachelor Informatique à l'<strong>ESGI</strong>.
+          </p>
+          <p>
+            Ce qui me fait avancer, c'est <strong>coder et créer</strong> : des applications qui rendent
+            service au quotidien, mais aussi des jeux et des expériences pour s'amuser entre amis.
+            J'apprends en construisant de vrais projets — je préfère comprendre chaque ligne que
+            j'écris plutôt que copier une solution toute faite.
+          </p>
+          <p>
+            Je mène mes études <strong>en parallèle d'un emploi</strong>, ce qui m'a appris l'organisation,
+            la rigueur et la gestion du temps. J'ai déjà réalisé mes <strong>premiers projets pour des clients</strong>,
+            je développe mon activité <strong>freelance</strong> et je veux créer des solutions tech utiles, comme le <strong>paiement mobile par QR code</strong>.
+          </p>
+        </div>
+        <aside class="carte-info revele">
+          <div class="carte-info__ligne"><span>🎓</span> Bachelor 2 Informatique — ESGI</div>
+          <div class="carte-info__ligne"><span>💼</span> Études + emploi en parallèle</div>
+          <div class="carte-info__ligne"><span>🚀</span> Objectif : freelance & projets tech utiles</div>
+          <div class="carte-info__ligne"><span>🗣️</span> Français</div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ========== PROJETS ========== -->
+    <section class="section" id="projets">
+      <h2 class="section__titre"><span class="num">02.</span> Projets</h2>
+
+      <div class="filtres" role="tablist" aria-label="Filtrer les projets">
+        <button class="filtre actif" data-filtre="tous">Tous</button>
+        <button class="filtre" data-filtre="client">Clients</button>
+        <button class="filtre" data-filtre="web">Web</button>
+        <button class="filtre" data-filtre="mobile">Mobile</button>
+        <button class="filtre" data-filtre="systeme">Systèmes & Cyber</button>
+        <button class="filtre" data-filtre="ecole">Projets ESGI</button>
+      </div>
+
+      <div class="grille-projets">
+
+        <!-- Polaris -->
+        <article class="projet projet--vedette revele" data-categories="web">
+          <div class="projet__entete">
+            <span class="projet__icone">✦</span>
+            <span class="statut statut--encours">En développement</span>
+          </div>
+          <h3>Polaris</h3>
+          <p>
+            Tu te souviens d'une scène, mais plus du titre ? Polaris utilise l'IA pour retrouver un
+            <strong>film, une série, un jeu vidéo ou un livre</strong> à partir d'une simple description.
+            L'app indique aussi <strong>où le regarder</strong> (plateformes de streaming), propose des
+            suggestions, un quiz et les sorties cinéma — avec notes, likes et commentaires.
+          </p>
+          <ul class="tags">
+            <li>Next.js</li><li>JavaScript</li><li>Tailwind CSS</li><li>Supabase</li>
+            <li>API TMDB</li><li>API Anthropic (IA)</li><li>Vercel</li>
+          </ul>
+          <p class="projet__role">Projet solo · site web d'abord, puis application mobile (APK)</p>
+          <a class="projet__lien" href="https://polaris-7694.vercel.app" target="_blank" rel="noopener">Voir le site en ligne →</a>
+        </article>
+
+        <!-- Pretty Fragrance -->
+        <article class="projet revele" data-categories="web client">
+          <div class="projet__entete">
+            <span class="projet__icone">🌸</span>
+            <span class="statut statut--fini">Terminé · En ligne</span>
+          </div>
+          <h3>Pretty Fragrance</h3>
+          <p class="projet__role">Projet client · site livré et en ligne</p>
+          <p>
+            Boutique en ligne de parfums. Front-end en HTML, CSS et JavaScript,
+            <strong>API back-end codée moi-même en PHP</strong>, prise de commande avec envoi d'e-mail
+            et <strong>espace d'administration</strong> pour que le gérant gère le catalogue à distance.
+          </p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>API REST</li><li>Hébergement</li></ul>
+          <a class="projet__lien" href="https://prettyfragrance.infinityfreeapp.com/?v=2" target="_blank" rel="noopener">Voir le site en ligne →</a>
+        </article>
+
+        <!-- Capsule -->
+        <article class="projet revele" data-categories="mobile client">
+          <div class="projet__entete">
+            <span class="projet__icone">💊</span>
+            <span class="statut statut--encours">En développement</span>
+          </div>
+          <h3>Capsule</h3>
+          <p class="projet__role">Projet client</p>
+          <p>
+            Application mobile développée pour un client avec React Native et Expo,
+            construite écran par écran, de la maquette au code.
+          </p>
+          <ul class="tags"><li>React Native</li><li>Expo</li><li>UI mobile</li></ul>
+        </article>
+
+        <!-- NOCTURNE -->
+        <article class="projet revele" data-categories="mobile">
+          <div class="projet__entete">
+            <span class="projet__icone">🌙</span>
+            <span class="statut statut--encours">En développement</span>
+          </div>
+          <h3>NOCTURNE</h3>
+          <p>
+            L'appli des soirées entre potes : défis, missions, confessions et <strong>jeux multijoueurs
+            en ligne</strong> où chacun joue sur son propre téléphone (type « Mr White »).
+          </p>
+          <ul class="tags"><li>React Native</li><li>Expo</li><li>Temps réel</li></ul>
+        </article>
+
+        <!-- Réseau de neurones C -->
+        <article class="projet revele" data-categories="ecole">
+          <div class="projet__entete">
+            <span class="projet__icone">🧠</span>
+            <span class="statut statut--ecole">ESGI · Équipe de 3</span>
+          </div>
+          <h3>EcoSmart Building</h3>
+          <p>
+            <strong>Réseau de neurones codé en langage C</strong> pour prédire la consommation énergétique
+            d'un bâtiment. Mon rôle : l'<strong>acquisition et la normalisation des données</strong>
+            (lecture des CSV, stockage en mémoire, préparation pour l'entraînement).
+          </p>
+          <ul class="tags"><li>Langage C</li><li>IA / Machine Learning</li><li>Traitement de données</li><li>Travail en équipe</li></ul>
+        </article>
+
+        <!-- Lab Windows Server -->
+        <article class="projet revele" data-categories="systeme ecole">
+          <div class="projet__entete">
+            <span class="projet__icone">🖥️</span>
+            <span class="statut statut--ecole">ESGI · Lab</span>
+          </div>
+          <h3>Infrastructure Windows Server 2025</h3>
+          <p>
+            Mise en place d'un réseau d'entreprise : <strong>Active Directory</strong>, postes clients joints au
+            domaine, gestion des utilisateurs, <strong>redondance du contrôleur de domaine</strong> (second DC)
+            et serveur de fichiers avancé avec <strong>FSRM</strong> (quotas, filtrage, rapports).
+            Exposé oral + compte rendu technique.
+          </p>
+          <ul class="tags"><li>Windows Server 2025</li><li>Active Directory</li><li>FSRM</li><li>Administration système</li></ul>
+        </article>
+
+        <!-- Wazuh -->
+        <article class="projet revele" data-categories="systeme">
+          <div class="projet__entete">
+            <span class="projet__icone">🛡️</span>
+            <span class="statut statut--fini">Réalisé</span>
+          </div>
+          <h3>Supervision sécurité avec Wazuh</h3>
+          <p>
+            Projet de cybersécurité autour de <strong>Wazuh</strong>, un SIEM open source :
+            collecte des journaux, détection d'événements de sécurité et supervision des machines.
+          </p>
+          <ul class="tags"><li>Wazuh</li><li>SIEM</li><li>Cybersécurité</li><li>Linux</li></ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== COMPÉTENCES ========== -->
+    <section class="section" id="competences">
+      <h2 class="section__titre"><span class="num">03.</span> Compétences</h2>
+      <div class="grille-competences">
+        <div class="bloc-comp revele">
+          <h3>🌐 Développement web</h3>
+          <ul><li>HTML5 / CSS3</li><li>JavaScript</li><li>PHP (API)</li><li>Next.js</li><li>Tailwind CSS</li></ul>
+        </div>
+        <div class="bloc-comp revele">
+          <h3>📱 Mobile</h3>
+          <ul><li>React Native</li><li>Expo</li><li>Conception d'écrans</li></ul>
+        </div>
+        <div class="bloc-comp revele">
+          <h3>🗄️ Données & back-end</h3>
+          <ul><li>Supabase</li><li>API REST</li><li>Langage C</li><li>Intégration d'API (TMDB, IA)</li></ul>
+        </div>
+        <div class="bloc-comp revele">
+          <h3>🖥️ Systèmes & réseaux</h3>
+          <ul><li>Windows Server</li><li>Active Directory</li><li>FSRM</li><li>Cisco Packet Tracer</li></ul>
+        </div>
+        <div class="bloc-comp revele">
+          <h3>🛡️ Cybersécurité</h3>
+          <ul><li>Wazuh (SIEM)</li><li>Supervision & journaux</li></ul>
+        </div>
+        <div class="bloc-comp revele">
+          <h3>🧰 Outils</h3>
+          <ul><li>Git / GitHub</li><li>VS Code</li><li>Postman</li><li>Vercel</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PARCOURS ========== -->
+    <section class="section" id="parcours">
+      <h2 class="section__titre"><span class="num">04.</span> Parcours</h2>
+      <ol class="frise">
+        <li class="frise__item revele">
+          <span class="frise__date">2026 — 2027</span>
+          <h3>Bachelor 2 Informatique — ESGI</h3>
+          <p>Langage C, réseaux de neurones, administration Windows Server, travail en équipe sur projets.</p>
+        </li>
+        <li class="frise__item revele">
+          <span class="frise__date">En parallèle</span>
+          <h3>Emploi en parallèle des études</h3>
+          <p>Concilier cours, projets personnels et travail : organisation et rigueur au quotidien.</p>
+        </li>
+        <li class="frise__item revele">
+          <span class="frise__date">Freelance</span>
+          <h3>Projets clients</h3>
+          <p>Pretty Fragrance (boutique en ligne livrée et en ligne) et Capsule (application mobile) : des projets réalisés pour de vrais clients.</p>
+        </li>
+        <li class="frise__item revele">
+          <span class="frise__date">En continu</span>
+          <h3>Projets personnels</h3>
+          <p>Polaris et NOCTURNE : j'apprends chaque techno en construisant un vrai produit.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section contact" id="contact">
+      <h2 class="section__titre"><span class="num">05.</span> Contact</h2>
+      <p class="contact__intro">
+        Un site, une appli, une idée à concrétiser ? Je suis ouvert aux missions freelance
+        et aux opportunités. Écris-moi !
+      </p>
+      <form class="formulaire" id="formulaire" novalidate>
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" required placeholder="Ton nom">
+        </div>
+        <div class="champ">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="toi@exemple.com">
+        </div>
+        <div class="champ champ--large">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required placeholder="Parle-moi de ton projet..."></textarea>
+        </div>
+        <button type="submit" class="btn">Envoyer le message</button>
+        <p class="formulaire__retour" id="retour" role="status"></p>
+      </form>
+      <div class="reseaux">
+        <a href="mailto:ton.email@exemple.com" data-email>✉️ Email</a>
+        <a href="https://github.com/okagna" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pied">
+    <p>© <span id="annee"></span> <span data-nom>Ton Nom</span> — Conçu et codé en HTML, CSS & JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
