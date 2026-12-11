@@ -18,7 +18,7 @@
   <!-- ========== NAVIGATION ========== -->
   <header class="nav">
     <a href="#accueil" class="nav__logo">
-      <span class="etoile">✦</span> <span data-nom-court>TON NOM</span>
+      <span class="etoile">✦</span> <span data-nom-court>YOHANN</span>
     </a>
     <button class="nav__burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -36,9 +36,12 @@
 
     <!-- ========== ACCUEIL ========== -->
     <section class="hero" id="accueil">
-      <p class="hero__badge"><span class="point-vert"></span> Ouvert aux missions freelance</p>
+      <div class="hero__haut">
+        <img src="photo.jpg" alt="Photo de profil" class="hero__photo" width="140" height="140">
+        <p class="hero__badge"><span class="point-vert"></span> Ouvert aux missions freelance</p>
+      </div>
       <h1 class="hero__titre">
-        Salut, moi c'est <span class="accent" data-nom>Ton Nom</span>.<br>
+        Salut, moi c'est <span class="accent" data-nom>Yohann Ondongo Okagna</span>.<br>
         Je crée des applis <span class="typing" id="typing"></span><span class="curseur">|</span>
       </h1>
       <p class="hero__texte">
@@ -51,7 +54,7 @@
         <a href="#contact" class="btn btn--contour">Discutons d'un projet</a>
       </div>
       <ul class="hero__stats">
-        <li><strong data-compteur="7">0</strong><span>projets réalisés ou en cours</span></li>
+        <li><strong data-compteur="8">0</strong><span>projets réalisés ou en cours</span></li>
         <li><strong data-compteur="4">0</strong><span>domaines : web, mobile, systèmes, cyber</span></li>
         <li><strong>B2</strong><span>ESGI · 2026-2027</span></li>
       </ul>
@@ -74,7 +77,7 @@
           <p>
             Je mène mes études <strong>en parallèle d'un emploi</strong>, ce qui m'a appris l'organisation,
             la rigueur et la gestion du temps. J'ai déjà réalisé mes <strong>premiers projets pour des clients</strong>,
-            je développe mon activité <strong>freelance</strong> et je veux créer des solutions tech utiles, comme le <strong>paiement mobile par QR code</strong>.
+            je développe mon activité <strong>freelance</strong> et je veux créer des solutions tech utiles au quotidien.
           </p>
         </div>
         <aside class="carte-info revele">
@@ -93,16 +96,17 @@
       <div class="filtres" role="tablist" aria-label="Filtrer les projets">
         <button class="filtre actif" data-filtre="tous">Tous</button>
         <button class="filtre" data-filtre="client">Clients</button>
+        <button class="filtre" data-filtre="perso">Perso</button>
         <button class="filtre" data-filtre="web">Web</button>
         <button class="filtre" data-filtre="mobile">Mobile</button>
         <button class="filtre" data-filtre="systeme">Systèmes & Cyber</button>
-        <button class="filtre" data-filtre="ecole">Projets ESGI</button>
+        <button class="filtre" data-filtre="ecole">Projets d'école</button>
       </div>
 
       <div class="grille-projets">
 
         <!-- Polaris -->
-        <article class="projet projet--vedette revele" data-categories="web">
+        <article class="projet projet--vedette revele" data-categories="web perso">
           <div class="projet__entete">
             <span class="projet__icone">✦</span>
             <span class="statut statut--encours">En développement</span>
@@ -118,7 +122,7 @@
             <li>Next.js</li><li>JavaScript</li><li>Tailwind CSS</li><li>Supabase</li>
             <li>API TMDB</li><li>API Anthropic (IA)</li><li>Vercel</li>
           </ul>
-          <p class="projet__role">Projet solo · site web d'abord, puis application mobile (APK)</p>
+          <p class="projet__role">Projet personnel · solo · site web d'abord, puis application mobile (APK)</p>
           <a class="projet__lien" href="https://polaris-7694.vercel.app" target="_blank" rel="noopener">Voir le site en ligne →</a>
         </article>
 
@@ -155,12 +159,13 @@
         </article>
 
         <!-- NOCTURNE -->
-        <article class="projet revele" data-categories="mobile">
+        <article class="projet revele" data-categories="mobile perso">
           <div class="projet__entete">
             <span class="projet__icone">🌙</span>
             <span class="statut statut--encours">En développement</span>
           </div>
           <h3>NOCTURNE</h3>
+          <p class="projet__role">Projet personnel</p>
           <p>
             L'appli des soirées entre potes : défis, missions, confessions et <strong>jeux multijoueurs
             en ligne</strong> où chacun joue sur son propre téléphone (type « Mr White »).
@@ -175,6 +180,7 @@
             <span class="statut statut--ecole">ESGI · Équipe de 3</span>
           </div>
           <h3>EcoSmart Building</h3>
+          <p class="projet__role">Projet d'école · ESGI · Lab</p>
           <p>
             <strong>Réseau de neurones codé en langage C</strong> pour prédire la consommation énergétique
             d'un bâtiment. Mon rôle : l'<strong>acquisition et la normalisation des données</strong>
@@ -187,9 +193,10 @@
         <article class="projet revele" data-categories="systeme ecole">
           <div class="projet__entete">
             <span class="projet__icone">🖥️</span>
-            <span class="statut statut--ecole">ESGI · Lab</span>
+            <span class="statut statut--fini">Réalisé</span>
           </div>
           <h3>Infrastructure Windows Server 2025</h3>
+          <p class="projet__role">Projet d'école · ESGI · Lab</p>
           <p>
             Mise en place d'un réseau d'entreprise : <strong>Active Directory</strong>, postes clients joints au
             domaine, gestion des utilisateurs, <strong>redondance du contrôleur de domaine</strong> (second DC)
@@ -200,17 +207,35 @@
         </article>
 
         <!-- Wazuh -->
-        <article class="projet revele" data-categories="systeme">
+        <article class="projet revele" data-categories="systeme ecole">
           <div class="projet__entete">
             <span class="projet__icone">🛡️</span>
             <span class="statut statut--fini">Réalisé</span>
           </div>
           <h3>Supervision sécurité avec Wazuh</h3>
+          <p class="projet__role">Projet d'école · ESGI · Lab</p>
           <p>
             Projet de cybersécurité autour de <strong>Wazuh</strong>, un SIEM open source :
             collecte des journaux, détection d'événements de sécurité et supervision des machines.
           </p>
           <ul class="tags"><li>Wazuh</li><li>SIEM</li><li>Cybersécurité</li><li>Linux</li></ul>
+        </article>
+
+        <!-- Workshop infra -->
+        <article class="projet revele" data-categories="systeme ecole web">
+          <div class="projet__entete">
+            <span class="projet__icone">🌐</span>
+            <span class="statut statut--fini">Réalisé</span>
+          </div>
+          <h3>Mini-infrastructure d'entreprise & portfolio WordPress</h3>
+          <p class="projet__role">Projet d'école · ESGI · Workshop individuel</p>
+          <p>
+            Infrastructure d'entreprise entièrement virtualisée sur <strong>4 VM</strong> : <strong>pfSense</strong> en passerelle WAN/LAN,
+            <strong>Windows Server</strong> (Active Directory, DNS, DHCP), un <strong>serveur Debian intégré au domaine</strong>
+            avec une pile LAMP et <strong>WordPress</strong>, et un poste client Windows 11 joint au domaine.
+            Le portfolio WordPress est publié sur le réseau interne via un nom DNS dédié (portfolio.<em>domaine</em>.loc).
+          </p>
+          <ul class="tags"><li>VMware Workstation</li><li>pfSense</li><li>Windows Server</li><li>AD DS / DNS / DHCP</li><li>Debian</li><li>LAMP</li><li>WordPress</li></ul>
         </article>
 
       </div>
@@ -222,7 +247,7 @@
       <div class="grille-competences">
         <div class="bloc-comp revele">
           <h3>🌐 Développement web</h3>
-          <ul><li>HTML5 / CSS3</li><li>JavaScript</li><li>PHP (API)</li><li>Next.js</li><li>Tailwind CSS</li></ul>
+          <ul><li>HTML5 / CSS3</li><li>JavaScript</li><li>PHP (API)</li><li>Next.js</li><li>Tailwind CSS</li><li>WordPress</li></ul>
         </div>
         <div class="bloc-comp revele">
           <h3>📱 Mobile</h3>
@@ -234,7 +259,7 @@
         </div>
         <div class="bloc-comp revele">
           <h3>🖥️ Systèmes & réseaux</h3>
-          <ul><li>Windows Server</li><li>Active Directory</li><li>FSRM</li><li>Cisco Packet Tracer</li></ul>
+          <ul><li>Windows Server</li><li>Active Directory</li><li>DNS / DHCP</li><li>FSRM</li><li>Linux (Debian)</li><li>pfSense</li><li>VMware</li><li>Cisco Packet Tracer</li></ul>
         </div>
         <div class="bloc-comp revele">
           <h3>🛡️ Cybersécurité</h3>
@@ -255,6 +280,11 @@
           <span class="frise__date">2026 — 2027</span>
           <h3>Bachelor 2 Informatique — ESGI</h3>
           <p>Langage C, réseaux de neurones, administration Windows Server, travail en équipe sur projets.</p>
+        </li>
+        <li class="frise__item revele">
+          <span class="frise__date">2025 — 2026</span>
+          <h3>L2 Mathématiques-Informatique — USMB</h3>
+          <p>Bases solides en mathématiques et en programmation, premiers projets informatiques.</p>
         </li>
         <li class="frise__item revele">
           <span class="frise__date">En parallèle</span>
@@ -298,16 +328,16 @@
         <p class="formulaire__retour" id="retour" role="status"></p>
       </form>
       <div class="reseaux">
-        <a href="mailto:ton.email@exemple.com" data-email>✉️ Email</a>
+        <a href="#" data-email>✉️ Email</a>
         <a href="https://github.com/okagna" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/yohann-ondongo-okagna-6465b5367/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </section>
 
   </main>
 
   <footer class="pied">
-    <p>© <span id="annee"></span> <span data-nom>Ton Nom</span> — Conçu et codé en HTML, CSS & JavaScript.</p>
+    <p>© <span id="annee"></span> <span data-nom>Yohann Ondongo Okagna</span> — Conçu et codé en HTML, CSS & JavaScript.</p>
   </footer>
 
   <script src="script.js"></script>

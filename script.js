@@ -4,9 +4,9 @@
 
 /* ---------- 1. TES INFOS PERSO (modifie ici, ça se met à jour partout) ---------- */
 const MES_INFOS = {
-  nom: "Ton Nom",              // ex : "Jean Mabiala"
-  nomCourt: "TON NOM",         // affiché dans le logo
-  email: "ton.email@exemple.com"
+  nom: "Yohann Ondongo Okagna",              // ex : "Jean Mabiala"
+  nomCourt: "YOHANN",         // affiché dans le logo
+  email: "ondongookagna@gmail.com"
 };
 
 document.querySelectorAll("[data-nom]").forEach(el => el.textContent = MES_INFOS.nom);
