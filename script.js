@@ -15,6 +15,9 @@ document.querySelectorAll("[data-email]").forEach(el => el.href = "mailto:" + ME
 document.getElementById("annee").textContent = new Date().getFullYear();
 
 
+let langue = "fr"; // langue affichée ("fr" ou "en"), gérée dans la partie 9
+
+
 /* ---------- 2. CIEL ÉTOILÉ (canvas) ---------- */
 const canvas = document.getElementById("ciel");
 const ctx = canvas.getContext("2d");
@@ -56,7 +59,7 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
 
 
 /* ---------- 3. EFFET MACHINE À ÉCRIRE ---------- */
-const mots = ["web.", "mobiles.", "utiles.", "pour s'amuser.", "avec de l'IA."];
+let mots = TEXTES.fr.mots;
 const zoneTexte = document.getElementById("typing");
 let indexMot = 0, indexLettre = 0, efface = false;
 
@@ -187,17 +190,70 @@ formulaire.addEventListener("submit", e => {
   });
 
   if (!valide) {
-    retour.textContent = "Merci de remplir correctement tous les champs.";
+    retour.textContent = TEXTES[langue].erreurForm;
     retour.className = "formulaire__retour ko";
     return;
   }
 
   const [nom, email, message] = champs.map(c => c.value.trim());
-  const sujet = encodeURIComponent(`Contact portfolio — ${nom}`);
+  const sujet = encodeURIComponent(`${TEXTES[langue].sujetMail} — ${nom}`);
   const corps = encodeURIComponent(`${message}\n\n— ${nom} (${email})`);
   window.location.href = `mailto:${MES_INFOS.email}?subject=${sujet}&body=${corps}`;
 
-  retour.textContent = "Ta messagerie va s'ouvrir avec le message prêt à envoyer ✦";
+  retour.textContent = TEXTES[langue].succesForm;
   retour.className = "formulaire__retour ok";
   formulaire.reset();
 });
+
+
+/* ---------- 9. TRADUCTION FR / EN ---------- */
+// Les éléments à traduire : on retrouve leur version anglaise dans TRADUCTIONS_EN (traductions.js)
+// grâce à leur texte français.
+const ELEMENTS_A_TRADUIRE = [
+  ".nav__liens a", ".hero__badge", ".hero__texte", ".hero__actions a", ".hero__stats span",
+  ".section__titre", ".apropos__texte p", ".carte-info__ligne", ".filtre", ".statut",
+  ".projet h3", ".projet__role", ".projet > p", ".projet__lien", ".tags li",
+  ".bloc-comp h3", ".bloc-comp li", ".frise__date", ".frise__item h3", ".frise__item p",
+  ".contact__intro", ".champ label", ".formulaire .btn", ".reseaux a", "[data-i18n]"
+].join(", ");
+
+const boutonLangue = document.getElementById("langue");
+const normaliser = texte => texte.replace(/\s+/g, " ").trim();
+
+function changerLangue(nouvelle) {
+  langue = nouvelle;
+  document.documentElement.lang = langue;
+  document.title = TEXTES[langue].titrePage;
+
+  document.querySelectorAll(ELEMENTS_A_TRADUIRE).forEach(el => {
+    if (el.dataset.fr === undefined) el.dataset.fr = el.innerHTML;  // on garde le français d'origine
+    const traduction = TRADUCTIONS_EN[normaliser(el.dataset.fr)];
+    el.innerHTML = (langue === "en" && traduction) ? traduction : el.dataset.fr;
+  });
+
+  // Placeholders du formulaire
+  Object.entries(TEXTES[langue].placeholders).forEach(([id, texte]) => {
+    document.getElementById(id).placeholder = texte;
+  });
+  document.querySelector(".hero__photo")?.setAttribute("alt", TEXTES[langue].photo);
+
+  // Effet machine à écrire : on repart sur les mots de la nouvelle langue
+  mots = TEXTES[langue].mots;
+  indexMot = 0; indexLettre = 0; efface = false;
+
+  // Bouton : affiche l'AUTRE langue
+  boutonLangue.textContent = TEXTES[langue].boutonLangue;
+  boutonLangue.setAttribute("aria-label", TEXTES[langue].labelLangue);
+
+  // Les éléments réécrits doivent rester visibles (animation d'apparition)
+  document.querySelectorAll(".revele.visible").forEach(el => el.classList.add("visible"));
+
+  try { localStorage.setItem("langue", langue); } catch (e) { /* stockage indisponible */ }
+}
+
+boutonLangue.addEventListener("click", () => changerLangue(langue === "fr" ? "en" : "fr"));
+
+// Au chargement : on reprend la dernière langue choisie
+let langueSauvee = "fr";
+try { langueSauvee = localStorage.getItem("langue") || "fr"; } catch (e) {}
+if (langueSauvee === "en") changerLangue("en");

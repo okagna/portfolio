@@ -88,6 +88,14 @@ strong { color: #fff; font-weight: 600; }
 .nav__liens a:not(.btn):hover::after,
 .nav__liens a.actif::after { width: 100%; }
 
+.langue {
+  font-family: var(--police-code); font-size: .8rem; font-weight: 500;
+  padding: .4rem .75rem; border-radius: 999px;
+  border: 1px solid var(--bordure); background: transparent;
+  color: var(--texte-doux); cursor: pointer; transition: .2s;
+}
+.langue:hover { color: var(--or); border-color: var(--or); }
+
 .nav__burger { display: none; background: none; border: none; cursor: pointer; padding: .5rem; }
 .nav__burger span { display: block; width: 24px; height: 2px; background: var(--texte); margin: 5px 0; transition: .3s; }
 .nav__burger.ouvert span:nth-child(1) { transform: translateY(7px) rotate(45deg); }

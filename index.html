@@ -29,6 +29,7 @@
       <a href="#competences">Compétences</a>
       <a href="#parcours">Parcours</a>
       <a href="#contact" class="btn btn--petit">Me contacter</a>
+      <button class="langue" id="langue" type="button" aria-label="Switch to English">EN</button>
     </nav>
   </header>
 
@@ -41,8 +42,8 @@
         <p class="hero__badge"><span class="point-vert"></span> Ouvert aux missions freelance</p>
       </div>
       <h1 class="hero__titre">
-        Salut, moi c'est <span class="accent" data-nom>Yohann Ondongo Okagna</span>.<br>
-        Je crée des applis <span class="typing" id="typing"></span><span class="curseur">|</span>
+        <span data-i18n>Salut, moi c'est</span> <span class="accent" data-nom>Yohann Ondongo Okagna</span>.<br>
+        <span data-i18n>Je crée des applis</span> <span class="typing" id="typing"></span><span class="curseur">|</span>
       </h1>
       <p class="hero__texte">
         Étudiant en <strong>Bachelor 2 Informatique à l'ESGI</strong>.
@@ -54,7 +55,7 @@
         <a href="#contact" class="btn btn--contour">Discutons d'un projet</a>
       </div>
       <ul class="hero__stats">
-        <li><strong data-compteur="8">0</strong><span>projets réalisés ou en cours</span></li>
+        <li><strong data-compteur="13">0</strong><span>projets réalisés ou en cours</span></li>
         <li><strong data-compteur="4">0</strong><span>domaines : web, mobile, systèmes, cyber</span></li>
         <li><strong>B2</strong><span>ESGI · 2026-2027</span></li>
       </ul>
@@ -71,8 +72,8 @@
           <p>
             Ce qui me fait avancer, c'est <strong>coder et créer</strong> : des applications qui rendent
             service au quotidien, mais aussi des jeux et des expériences pour s'amuser entre amis.
-            J'apprends en construisant de vrais projets — je préfère comprendre chaque ligne que
-            j'écris plutôt que copier une solution toute faite.
+            J'apprends en construisant de vrais projets, avec l'<strong>IA comme outil de travail</strong> :
+            elle m'aide à avancer plus vite, et je prends le temps de comprendre le code pour le maîtriser.
           </p>
           <p>
             Je mène mes études <strong>en parallèle d'un emploi</strong>, ce qui m'a appris l'organisation,
@@ -84,7 +85,7 @@
           <div class="carte-info__ligne"><span>🎓</span> Bachelor 2 Informatique — ESGI</div>
           <div class="carte-info__ligne"><span>💼</span> Études + emploi en parallèle</div>
           <div class="carte-info__ligne"><span>🚀</span> Objectif : freelance & projets tech utiles</div>
-          <div class="carte-info__ligne"><span>🗣️</span> Français</div>
+          <div class="carte-info__ligne"><span>🗣️</span> Français · Anglais (B2)</div>
         </aside>
       </div>
     </section>
@@ -238,6 +239,74 @@
           <ul class="tags"><li>VMware Workstation</li><li>pfSense</li><li>Windows Server</li><li>AD DS / DNS / DHCP</li><li>Debian</li><li>LAMP</li><li>WordPress</li></ul>
         </article>
 
+        <!-- Projets Licence USMB -->
+        <article class="projet revele" data-categories="ecole web">
+          <div class="projet__entete">
+            <span class="projet__icone">♟️</span>
+            <span class="statut statut--fini">Réalisé</span>
+          </div>
+          <h3>Jeu d'échecs web</h3>
+          <p class="projet__role">Projet d'école · Licence MISI · USMB</p>
+          <p>
+            Jeu d'échecs jouable dans le navigateur : <strong>plateau, pièces et règles</strong> codés en HTML, CSS et JavaScript, avec une <strong>partie base de données</strong> pour enregistrer les données du jeu.
+          </p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Base de données</li></ul>
+        </article>
+
+        <article class="projet revele" data-categories="ecole">
+          <div class="projet__entete">
+            <span class="projet__icone">🗺️</span>
+            <span class="statut statut--fini">Réalisé</span>
+          </div>
+          <h3>Jeu d'aventure en Java</h3>
+          <p class="projet__role">Projet d'école · Licence Maths-Info · USMB</p>
+          <p>
+            Programmation de la <strong>logique d'un jeu d'aventure</strong> en Java, en <strong>programmation orientée objet</strong> (classes, objets, méthodes).
+          </p>
+          <ul class="tags"><li>Java</li><li>Programmation orientée objet</li><li>Jeu</li></ul>
+        </article>
+
+        <article class="projet revele" data-categories="ecole">
+          <div class="projet__entete">
+            <span class="projet__icone">🖼️</span>
+            <span class="statut statut--fini">Réalisé</span>
+          </div>
+          <h3>Traitement d'images en Python</h3>
+          <p class="projet__role">Projet d'école · Licence MISI · USMB</p>
+          <p>
+            Programme de <strong>manipulation d'images</strong> : lecture d'une image pixel par pixel et application de transformations (filtres, modifications des couleurs…).
+          </p>
+          <ul class="tags"><li>Python</li><li>Traitement d'images</li><li>Algorithmique</li></ul>
+        </article>
+
+        <article class="projet revele" data-categories="ecole">
+          <div class="projet__entete">
+            <span class="projet__icone">🌳</span>
+            <span class="statut statut--fini">Réalisé</span>
+          </div>
+          <h3>Arbres de décision en OCaml</h3>
+          <p class="projet__role">Projet d'école · Licence Maths-Info · USMB</p>
+          <p>
+            Projet d'<strong>apprentissage automatique</strong> en OCaml : construction d'<strong>arbres de décision</strong> pour évaluer et classer des avis à partir des mots qu'ils contiennent.
+          </p>
+          <ul class="tags"><li>OCaml</li><li>Programmation fonctionnelle</li><li>Arbres de décision</li><li>Machine Learning</li></ul>
+        </article>
+
+        <article class="projet revele" data-categories="ecole">
+          <div class="projet__entete">
+            <span class="projet__icone">🔥</span>
+            <span class="statut statut--fini">Réalisé</span>
+          </div>
+          <h3>Simulation de propagation de chaleur</h3>
+          <p class="projet__role">Projet d'école · Licence Maths-Info · USMB</p>
+          <p>
+            Projet à la croisée des <strong>mathématiques et de l'informatique</strong> : simulation en C de la
+            <strong>propagation de la chaleur dans une maison</strong>, à partir d'une modélisation mathématique
+            et de calculs numériques.
+          </p>
+          <ul class="tags"><li>Langage C</li><li>Simulation numérique</li><li>Modélisation mathématique</li></ul>
+        </article>
+
       </div>
     </section>
 
@@ -245,6 +314,10 @@
     <section class="section" id="competences">
       <h2 class="section__titre"><span class="num">03.</span> Compétences</h2>
       <div class="grille-competences">
+        <div class="bloc-comp revele">
+          <h3>💻 Langages</h3>
+          <ul><li>JavaScript</li><li>PHP</li><li>C</li><li>Python</li><li>Java</li><li>OCaml</li></ul>
+        </div>
         <div class="bloc-comp revele">
           <h3>🌐 Développement web</h3>
           <ul><li>HTML5 / CSS3</li><li>JavaScript</li><li>PHP (API)</li><li>Next.js</li><li>Tailwind CSS</li><li>WordPress</li></ul>
@@ -337,9 +410,10 @@
   </main>
 
   <footer class="pied">
-    <p>© <span id="annee"></span> <span data-nom>Yohann Ondongo Okagna</span> — Conçu et codé en HTML, CSS & JavaScript.</p>
+    <p>© <span id="annee"></span> <span data-nom>Yohann Ondongo Okagna</span> <span data-i18n>— Conçu et codé en HTML, CSS & JavaScript.</span></p>
   </footer>
 
+  <script src="traductions.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
